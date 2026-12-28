@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: Georgia, 'Times New Roman', serif;
+  --color-navy: #14283f;
+  --color-page: #eff3f7;
+  --color-weekday: #f5f8fb;
+  --color-weekend: #e3ecf4;
+  --color-line: #b9cbdc;
+  --color-ink: #1b2b40;
+  --color-muted: #5b6b7d;
+  --color-label: #dbe6f1;
+  --color-sage: #4f6f5c;
+  --color-sage-tint: #e1ebe4;
+}
+
+body {
+  @apply bg-page text-ink antialiased;
+}
