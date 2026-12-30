@@ -77,9 +77,24 @@ Without Docker (requires Node.js LTS):
 
 ```powershell
 cd frontend
-npm install
+npm ci
 npm run dev
 ```
+
+### Continuous integration
+
+GitHub Actions runs the frontend checks for every pull request and every push to `main`. The workflow installs dependencies from `frontend/package-lock.json`, lints the source, then type-checks and builds the Vite application.
+
+Run the same checks locally with:
+
+```powershell
+cd frontend
+npm ci
+npm run lint
+npm run build
+```
+
+The current Docker setup is for local development only. Production image publishing and Kubernetes deployment will be designed separately from CI.
 
 ### Project layout
 
